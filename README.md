@@ -2,6 +2,8 @@
 
 > 不是天气预报，而是告诉你怎么穿、要不要出门、需要准备什么。
 
+> 截图占位：`screenshots/app.png` — 完整穿搭建议页面（天气摘要 + 穿搭卡片 + 风险提醒）【需手动截图放置】
+
 ---
 
 ## 解决的真正问题
@@ -159,6 +161,13 @@ cd frontend && npm install && npm run dev
 - [反馈闭环设计](docs/FEEDBACK_LOOP.md)
 - [API 文档](docs/API.md)
 - [Prompt 设计文档](docs/PROMPTS.md)
+
+---
+
+## 其他 AI 产品
+
+- [出行助手](https://github.com/zhangxiaoyue-ui/travel-assistant) — AI 旅行路线规划，粘贴攻略链接 → 地图路线 → 导出高德导航
+- [MoodTune AI](https://github.com/zhangxiaoyue-ui/moodtune-ai) — 情绪音乐推荐，输入心情 → AI 推荐歌曲 → 网易云收听
 
 ---
 
